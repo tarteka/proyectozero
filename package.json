@@ -11,9 +11,9 @@
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
-    "@next/mdx": "^16.4.6",
-    "framer-motion": "^14.14.0",
-    "next": "16.4.6",
+    "@next/mdx": "^16.5.3",
+    "framer-motion": "^15.0.3",
+    "next": "^16.5.3",
     "next-intl": "^4.8.2",
     "next-themes": "^0.4.6",
     "react": "^19.3.0",
@@ -28,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^10.15.0",
-    "eslint-config-next": "^16.3.8",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
