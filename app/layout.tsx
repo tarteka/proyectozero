@@ -40,6 +40,7 @@ export default async function RootLayout({
     <html lang={locale} suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://stats.proyectozero.org" />
+        <link rel="me" href="https://social.etxetik.org/@tarteka" />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} bg-background font-sans text-foreground antialiased`}
